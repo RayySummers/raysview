@@ -116,7 +116,7 @@ const zh: AboutCopy = {
     '备案号：',
     { href: LINKS.icp, label: '渝 ICP 备 2026010610 号', external: true },
   ],
-  updated: '最近更新：2026-09-15',
+  updated: '最近更新：2026-12-31',
 };
 
 const en: AboutCopy = {
@@ -176,7 +176,7 @@ const en: AboutCopy = {
     'ICP filing: ',
     { href: LINKS.icp, label: '渝 ICP 备 2026010610 号', external: true },
   ],
-  updated: 'Last updated: 2026-09-15',
+  updated: 'Last updated: 2026-12-31',
 };
 
 export const ABOUT: Record<Lang, AboutCopy> = { zh, en };
