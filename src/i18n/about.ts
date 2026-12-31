@@ -52,8 +52,6 @@ const LINKS = {
     'https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzYzNTI3NjQwMg==#wechat_redirect',
   zhihu: 'https://www.zhihu.com/people/hunderlineh',
   github: 'https://github.com/RayySummers',
-  bluesky: 'https://bsky.app/profile/rayysummers.bsky.social',
-  x: 'https://x.com/xRayySummers',
   repo: 'https://github.com/RayySummers/raysview',
   miFont: 'https://hyperos.mi.com/font',
   miFontLicense:
@@ -88,8 +86,6 @@ const zh: AboutCopy = {
     { name: '微信公众号', href: LINKS.wechat, handle: '@RayView365' },
     { name: '知乎', href: LINKS.zhihu, handle: '@睿见RayView' },
     { name: 'GitHub', href: LINKS.github, handle: '@RayySummers' },
-    { name: 'Bluesky', href: LINKS.bluesky, handle: '@rayysummers.bsky.social' },
-    { name: 'X', href: LINKS.x, handle: '@xRayySummers' },
   ],
   historyHeading: '关于睿见 RayView',
   history: [
@@ -146,8 +142,6 @@ const en: AboutCopy = {
     { name: 'WeChat Official Account', href: LINKS.wechat, handle: '@RayView365' },
     { name: 'Zhihu', href: LINKS.zhihu, handle: '@睿见RayView' },
     { name: 'GitHub', href: LINKS.github, handle: '@RayySummers' },
-    { name: 'Bluesky', href: LINKS.bluesky, handle: '@rayysummers.bsky.social' },
-    { name: 'X', href: LINKS.x, handle: '@xRayySummers' },
   ],
   historyHeading: 'About RayView',
   history: [
